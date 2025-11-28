@@ -1,5 +1,4 @@
 // annotation
-
 const age: number = 10; // number
 const nameA: string = "abc"; // string
 const isHuman: boolean = true; // boolean

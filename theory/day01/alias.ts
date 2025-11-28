@@ -1,3 +1,4 @@
+export {};
 type ABC = string | string[];
 const a6: ABC = "메가 커피";
 

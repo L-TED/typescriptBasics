@@ -59,11 +59,11 @@ type subway = Bread & Cheese & Topping & Vegetable & Source;
 type subwayWOSource = Omit<subway, "source">;
 type subwayWOVegetable = Omit<subway, "vegetable">;
 
-type Student = {
+type Students = {
   name: string;
   age: number;
   major: string;
 };
 
-type Test = Pick<Student, "name" | "age">;
-type Test1 = Omit<Student, "major">;
+type Test = Pick<Students, "name" | "age">;
+type Test1 = Omit<Students, "major">;
